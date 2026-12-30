@@ -53,26 +53,9 @@ npm run start
 
 ---
 
-## Deploy Safely to Vercel (Free Tier)
+## Deploy to Vercel
 
-1. Push this folder to a **GitHub** repository (keep `.env.local` out of Git — already ignored in `.gitignore`).
-2. Go to [vercel.com/new](https://vercel.com/new) and import the repository.
-3. Keep the default **Next.js** build settings — **no environment variables are required**.
-4. Click **Deploy**. Your public portfolio URL is ready and safe to share on Upwork!
+1. Import this repository at [vercel.com/new](https://vercel.com/new).
+2. Keep the default **Next.js** build settings — **no environment variables are required**.
+3. Click **Deploy**.
 
----
-
-## Upwork Portfolio Description (Ready to Copy)
-
-**Title:** `PulseDesk AI — Bilingual AI Customer Support & Reporting SaaS (Next.js / TypeScript)`
-
-**Description:**
-> Designed and built **PulseDesk AI**, a responsive bilingual (English / Turkish) SaaS dashboard for AI-assisted customer support, content generation, and executive reporting.
->
-> **Highlights:**
-> - **Overview & Analytics:** Interactive Recharts visualizations (7d/30d/90d), SLA monitoring, team AI-assist leaderboard, UTF-8 CSV/JSON exports, and print-ready PDF reports.
-> - **AI Support Inbox:** 3-pane workspace with ticket triage, live replies, new ticket modal, and an AI Copilot panel delivering instant summaries, sentiment/risk scoring, KB matching, and 3-tone reply drafts.
-> - **Content Studio:** Structured generator for help center articles, release notes, escalation emails, and executive summaries with Markdown export.
-> - **Security-First Engineering:** Strict Zod API validation, per-client rate limiting, CSP & hardened HTTP headers, XSS-safe rendering, CSV formula-injection neutralization, and an isolated sandbox mode.
->
-> **Tech Stack:** Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS v4, Recharts, Zod, Lucide Icons.
